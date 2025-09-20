@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "385160159876",
+    "project_id": "talabety-95141",
+    "storage_bucket": "talabety-95141.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385160159876:android:bcea70ce5c2799681f98d1",
+        "android_client_info": {
+          "package_name": "com.example.mahgoubpos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACGF9UBoddO9FOmhbuqKs2G8XPZ-1KjAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
